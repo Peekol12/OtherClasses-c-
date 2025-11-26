@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vikto\\source\\repos\\OtherClasses\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CB562C86-8447-49B5-8376-4FFB0F7530E2}|OtherClasses\\OtherClasses.csproj|c:\\users\\vikto\\source\\repos\\otherclasses\\otherclasses\\classes\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB562C86-8447-49B5-8376-4FFB0F7530E2}|OtherClasses\\OtherClasses.csproj|solutionrelative:otherclasses\\classes\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB562C86-8447-49B5-8376-4FFB0F7530E2}|OtherClasses\\OtherClasses.csproj|c:\\users\\vikto\\source\\repos\\otherclasses\\otherclasses\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CB562C86-8447-49B5-8376-4FFB0F7530E2}|OtherClasses\\OtherClasses.csproj|solutionrelative:otherclasses\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB562C86-8447-49B5-8376-4FFB0F7530E2}|OtherClasses\\OtherClasses.csproj|c:\\users\\vikto\\source\\repos\\otherclasses\\otherclasses\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB562C86-8447-49B5-8376-4FFB0F7530E2}|OtherClasses\\OtherClasses.csproj|solutionrelative:otherclasses\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 209,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\vikto\\source\\repos\\OtherClasses\\OtherClasses\\Classes\\Client.cs",
+              "RelativeDocumentMoniker": "OtherClasses\\Classes\\Client.cs",
+              "ToolTip": "C:\\Users\\vikto\\source\\repos\\OtherClasses\\OtherClasses\\Classes\\Client.cs",
+              "RelativeToolTip": "OtherClasses\\Classes\\Client.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T08:08:19.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\vikto\\source\\repos\\OtherClasses\\OtherClasses\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "OtherClasses\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\vikto\\source\\repos\\OtherClasses\\OtherClasses\\MainWindow.xaml",
+              "RelativeToolTip": "OtherClasses\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-26T08:07:47.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\vikto\\source\\repos\\OtherClasses\\OtherClasses\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "OtherClasses\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\vikto\\source\\repos\\OtherClasses\\OtherClasses\\MainWindow.xaml.cs",
+              "RelativeToolTip": "OtherClasses\\MainWindow.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T08:07:47.843Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
