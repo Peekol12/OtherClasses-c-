@@ -1,0 +1,21 @@
+﻿<Window x:Class="OtherClasses.MainMenu"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:OtherClasses"
+        mc:Ignorable="d"
+        Title="Главное окно" Height="350" Width="600">
+    <Grid Background="Red">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Button x:Name="BtnNext" Grid.Column="0" Grid.Row="0" Content="Переход в доп.окно" Click="BtnNext_Click"/>
+        <Button x:Name="BtnExit" Grid.Column="1" Grid.Row="0" Content="Завершить работу" Click="BtnExit_Click"/>
+    </Grid>
+</Window>

@@ -1,0 +1,17 @@
+C:\Users\vikto\source\repos\OtherClasses\OtherClasses\obj\Debug\OtherClasses.csproj.AssemblyReference.cache
+C:\Users\vikto\source\repos\OtherClasses\OtherClasses\obj\Debug\App.g.cs
+C:\Users\vikto\source\repos\OtherClasses\OtherClasses\obj\Debug\OtherClasses_MarkupCompile.cache
+C:\Users\vikto\source\repos\OtherClasses\OtherClasses\obj\Debug\OtherClasses_MarkupCompile.lref
+C:\Users\vikto\source\repos\OtherClasses\OtherClasses\bin\Debug\OtherClasses.exe.config
+C:\Users\vikto\source\repos\OtherClasses\OtherClasses\bin\Debug\OtherClasses.exe
+C:\Users\vikto\source\repos\OtherClasses\OtherClasses\bin\Debug\OtherClasses.pdb
+C:\Users\vikto\source\repos\OtherClasses\OtherClasses\obj\Debug\OtherClasses.g.resources
+C:\Users\vikto\source\repos\OtherClasses\OtherClasses\obj\Debug\OtherClasses.Properties.Resources.resources
+C:\Users\vikto\source\repos\OtherClasses\OtherClasses\obj\Debug\OtherClasses.csproj.GenerateResource.cache
+C:\Users\vikto\source\repos\OtherClasses\OtherClasses\obj\Debug\OtherClasses.csproj.CoreCompileInputs.cache
+C:\Users\vikto\source\repos\OtherClasses\OtherClasses\obj\Debug\OtherClasses.exe
+C:\Users\vikto\source\repos\OtherClasses\OtherClasses\obj\Debug\OtherClasses.pdb
+C:\Users\vikto\source\repos\OtherClasses\OtherClasses\obj\Debug\Views\AdditionalWIndow.g.cs
+C:\Users\vikto\source\repos\OtherClasses\OtherClasses\obj\Debug\Views\AdditionalWIndow.baml
+C:\Users\vikto\source\repos\OtherClasses\OtherClasses\obj\Debug\Views\MainMenu.g.cs
+C:\Users\vikto\source\repos\OtherClasses\OtherClasses\obj\Debug\Views\MainMenu.baml
